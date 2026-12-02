@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Mogli&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=IT%20%26%20Cybersecurity%20Student&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Mogli&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=IT%20and%20Cybersecurity%20Student&descSize=18&descAlignY=58" />
 
 <a href="https://github.com/Mogli-01">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+an+OS+from+scratch+in+Rust+%F0%9F%A6%80;Learning+cybersecurity+one+bug+at+a+time+%F0%9F%94%90;Low-level+%7C+Systems+%7C+Security" alt="Typing SVG" />
